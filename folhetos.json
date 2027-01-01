@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-19",
+ "atualizado": "2027-01-01",
  "fonte": "https://arquisp.org.br/folheto-povo-de-deus/",
  "itens": [
   {
@@ -379,96 +379,6 @@
    "nome": "Solenidade da Santa Mãe de Deus",
    "folheto": "https://arquisp.org.br/wp-content/uploads/2025/10/Ano-50A-08-SOLENIDADE-DA-SANTA-MAE-DE-DEUS.pdf",
    "partituras": "https://arquisp.org.br/wp-content/uploads/2025/10/2026-Caderno-Completo-Santa-Mae-de-Deus.pdf"
-  },
-  {
-   "dataISO": "2026-01-01",
-   "nome": "Solenidade da Santa Mãe de Deus",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/10/Ano-50A-08-SOLENIDADE-DA-SANTA-MAE-DE-DEUS.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/10/2026-Caderno-Completo-Santa-Mae-de-Deus.pdf"
-  },
-  {
-   "dataISO": "2026-01-04",
-   "nome": "Solenidade da Epifania do Senhor",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/10/Ano-50A-09-SOLENIDADE-DA-EPIFANIA-DO-SENHOR.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/10/Caderno-Completo-Epifania-2026.pdf"
-  },
-  {
-   "dataISO": "2026-01-11",
-   "nome": "Festa do Batismo do Senhor",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/11/Ano-50A-10-BATISMO-DO-SENHOR.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-Festa-do-Batismo-do-Senhor.pdf"
-  },
-  {
-   "dataISO": "2026-01-18",
-   "nome": "2º Domingo do Tempo Comum",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/11/Ano-50A-11-2o-DOMINGO-DO-TEMPO-COMUM.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-II-Domingo-TC-A.pdf"
-  },
-  {
-   "dataISO": "2026-01-25",
-   "nome": "Solenidade da Conversão de São Paulo",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/11/Ano-50A-12-CONVERSAO-DE-SAO-PAULO.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-Conversao-de-S.-Paulo.pdf"
-  },
-  {
-   "dataISO": "2026-02-01",
-   "nome": "4º Domingo do Tempo Comum",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/12/Ano-50A-13-4o-DOMINGO-DO-TEMPO-COMUM.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-IV-Domingo-TC-A.pdf"
-  },
-  {
-   "dataISO": "2026-02-08",
-   "nome": "5º Domingo do Tempo Comum",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/12/Ano-50A-14-5o-DOMINGO-DO-TEMPO-COMUM.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-V-Domingo-A.pdf"
-  },
-  {
-   "dataISO": "2026-02-15",
-   "nome": "6º Domingo do Tempo Comum",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/12/Ano-50A-15-6o-DOMINGO-DO-TEMPO-COMUM.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-VI-Domingo-A.pdf"
-  },
-  {
-   "dataISO": "2026-02-18",
-   "nome": "Quarta-feira de Cinzas",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/12/Ano-50A-16-4a-FEIRA-DE-CINZAS.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-Quarta-feira-de-Cinzas.pdf"
-  },
-  {
-   "dataISO": "2026-02-22",
-   "nome": "1º Domingo da Quaresma",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2025/12/Ano-50A-17-1o-DOMINGO-DE-QUARESMA.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2025/12/2026-1-DOMINGO-QUARESMA-A.pdf"
-  },
-  {
-   "dataISO": "2026-03-01",
-   "nome": "2º Domingo da Quaresma",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2026/01/Ano-50A-18-2o-DOMINGO-DE-QUARESMA.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2026/02/2026-2-DOMINGO-QUARESMA-A.pdf"
-  },
-  {
-   "dataISO": "2026-03-08",
-   "nome": "3º Domingo da Quaresma",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2026/01/Ano-50A-19-3o-DOMINGO-DE-QUARESMA.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2026/02/2026-3-DOMINGO-QUARESMA-A.pdf"
-  },
-  {
-   "dataISO": "2026-03-15",
-   "nome": "4º Domingo da Quaresma",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2026/01/Ano-50A-20-4o-DOMINGO-DE-QUARESMA.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2026/02/2026-4-DOMINGO-QUARESMA-A.pdf"
-  },
-  {
-   "dataISO": "2026-03-22",
-   "nome": "5º Domingo da Quaresma",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2026/01/Ano-50A-21-5o-DOMINGO-DE-QUARESMA.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2026/02/2026-5-DOMINGO-QUARESMA-A.pdf"
-  },
-  {
-   "dataISO": "2026-03-29",
-   "nome": "Domingo de Ramos da Paixão do Senhor",
-   "folheto": "https://arquisp.org.br/wp-content/uploads/2026/01/Ano-50A-22-DOMINGO-DE-RAMOS-E-DA-PAIXAO-DO-SENHOR-DUPLO.pdf",
-   "partituras": "https://arquisp.org.br/wp-content/uploads/2026/02/2026-Domingo-de-Ramos.pdf"
   },
   {
    "dataISO": "2026-04-02",
